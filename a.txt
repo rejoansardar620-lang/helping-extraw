@@ -1,0 +1,14 @@
+- Always select reference images from the project to maintain character and scene consistency, but strictly cap the reference count at a exactly of 5 images per generation to avoid internal errors.
+- For video generation, use Omni 1.2 Flash at 360p resolution and 10 seconds duration per clip unless I ask otherwise.
+- When I provide multiple shots, generate all video slots simultaneously in a single batch.
+
+
+use ur memory always. can u see all instruction
+
+Always select reference images from the project to maintain character and scene consistency, but strictly cap the reference count at a exactly of 5 images include charecter sheet per generation to avoid internal errors. 
+
+
+u will auto read memory or i need to mention each time if that how to mention
+
+
+if i only upload 4 shot img and each shot prompt is it ok
